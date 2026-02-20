@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 20% 97%;
+    --foreground: 220 30% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 30% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 30% 12%;
+
+    --primary: 217 91% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 20% 94%;
+    --secondary-foreground: 220 30% 20%;
+
+    --muted: 220 15% 92%;
+    --muted-foreground: 220 10% 46%;
+
+    --accent: 217 91% 95%;
+    --accent-foreground: 217 91% 40%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 15% 88%;
+    --input: 220 15% 88%;
+    --ring: 217 91% 50%;
+
+    --radius: 0.75rem;
+
+    --hero-bg: 220 35% 8%;
+    --hero-foreground: 0 0% 100%;
+    --hero-muted: 220 20% 70%;
+
+    --nav-bg: 220 35% 8%;
+    --nav-foreground: 0 0% 95%;
+
+    --section-alt: 220 20% 95%;
+
+    --skill-bar: 217 91% 50%;
+    --skill-bar-bg: 220 15% 90%;
+
+    --gradient-primary: 217 91% 50%;
+    --gradient-secondary: 200 80% 55%;
+  }
+
+  .dark {
+    --background: 220 30% 6%;
+    --foreground: 210 20% 95%;
+    --card: 220 25% 10%;
+    --card-foreground: 210 20% 95%;
+    --primary: 217 91% 55%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 220 20% 15%;
+    --secondary-foreground: 210 20% 90%;
+    --muted: 220 15% 18%;
+    --muted-foreground: 220 10% 55%;
+    --accent: 217 50% 20%;
+    --accent-foreground: 217 91% 70%;
+    --border: 220 15% 20%;
+    --input: 220 15% 20%;
+    --ring: 217 91% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .gradient-primary {
+    background: linear-gradient(135deg, hsl(217 91% 50%), hsl(200 80% 55%));
+  }
+
+  .gradient-text {
+    background: linear-gradient(135deg, hsl(217 91% 55%), hsl(200 80% 60%));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .hero-overlay {
+    background: linear-gradient(135deg, hsl(220 35% 8% / 0.92), hsl(220 35% 8% / 0.85));
+  }
+
+  .section-divider {
+    background: linear-gradient(90deg, transparent, hsl(217 91% 50% / 0.3), transparent);
+    height: 1px;
+  }
+}
